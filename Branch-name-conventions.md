@@ -4,5 +4,5 @@
 * For bootstraping new tools : bootstrap/name-of-the-tool
 
 ## Develop and Master : 
-**Master is the current version of the project**
-**Develop is the next version of the project**
+**Master** is the current version of the project
+**Develop** is the next version of the project
